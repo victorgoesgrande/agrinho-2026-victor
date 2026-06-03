@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroVision 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 AgroVision 2026</h1>
+    <p>Agro forte, futuro sustentável</p>
+
+    <div class="topo">
+        <span id="relogio"></span>
+        <button id="temaBtn">🌙 Tema Escuro</button>
+    </div>
+</header>
+
+<main>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>🌾 Produção</h3>
+            <p id="producao">4250 t</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Consumo de Água</h3>
+            <p id="agua">68%</p>
+        </div>
+
+        <div class="card">
+            <h3>☀ Energia Solar</h3>
+            <p id="energia">82%</p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Sustentabilidade</h3>
+            <p id="sustentabilidade">90</p>
+        </div>
+
+    </section>
+
+    <section class="monitoramento">
+
+        <h2>Monitoramento do Solo</h2>
+
+        <p>Umidade</p>
+
+        <div class="barra">
+            <div id="umidadeBar" class="progresso"></div>
+        </div>
+
+        <p id="umidadeTexto">75%</p>
+
+    </section>
+
+    <section class="simulador">
+
+        <h2>Simulação Inteligente</h2>
+
+        <label>Irrigação:</label>
+        <select id="irrigacao">
+            <option value="baixa">Baixa</option>
+            <option value="media">Média</option>
+            <option value="alta">Alta</option>
+        </select>
+
+        <label>Energia:</label>
+        <select id="energiaTipo">
+            <option value="solar">Solar</option>
+            <option value="convencional">Convencional</option>
+        </select>
+
+        <label>Manejo:</label>
+        <select id="manejo">
+            <option value="sustentavel">Sustentável</option>
+            <option value="tradicional">Tradicional</option>
+        </select>
+
+        <button onclick="calcular()">Atualizar Indicadores</button>
+
+    </section>
+
+    <section class="cenario">
+
+        <h2>Dia de Decisão</h2>
+
+        <button onclick="gerarCenario()">
+            Gerar Cenário
+        </button>
+
+        <div id="evento"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Projeto Agrinho 2026 - AgroVision</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

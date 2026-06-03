@@ -1,0 +1,119 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f8f4;
+    color:#333;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.topo{
+    margin-top:10px;
+}
+
+#temaBtn{
+    padding:8px 15px;
+    border:none;
+    cursor:pointer;
+    border-radius:8px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    color:#2e7d32;
+}
+
+.monitoramento,
+.simulador,
+.cenario{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.barra{
+    width:100%;
+    height:30px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:10px;
+}
+
+.progresso{
+    height:100%;
+    width:75%;
+    background:#4caf50;
+}
+
+select,
+button{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    margin-bottom:15px;
+}
+
+button{
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b5e20;
+}
+
+#evento{
+    margin-top:20px;
+    font-weight:bold;
+    color:#1565c0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+}
+
+.dark{
+    background:#1a1a1a;
+    color:white;
+}
+
+.dark .card,
+.dark .monitoramento,
+.dark .simulador,
+.dark .cenario{
+    background:#2d2d2d;
+    color:white;
+}
